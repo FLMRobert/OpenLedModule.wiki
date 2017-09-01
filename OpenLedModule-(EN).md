@@ -16,12 +16,12 @@ Example: order three Module 1 PCBs
 * Order LEDs and resistors that are required for the LED module
 Example: for Module 1, you need to order six [OSRAM Duris E5](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5) LEDs and three 14 Ohm resistors
 
-* Solder your LED modules
+* Solder your LED modules  
 If you don't have reflow soldering equipment: go to a makerspace of your choice and solder it there.
 Most makerspaces own a temperature-controlle "pizza oven" for reflow soldering.
 With this oven, you can finalize your OpenLedModules.
 
-* Assemble your LED lamp
+* Assemble your LED lamp  
 Get all the material that is listed for the lamp module of your choice.
 Example: for the HandLamp you need an aluminium profile, a number of screws and a 3D printed hand grip.
 Feel free to change the lamp design by creating a fork of the lamp models that are presented here.
