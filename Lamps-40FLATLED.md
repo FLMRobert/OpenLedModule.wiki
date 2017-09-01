@@ -15,7 +15,7 @@ This 40FLATLED ceiling light can be soldered and assembled by an average tinkere
 
 ## Module
 
-40FLATLED is based on five Module 2 circuit boards.
+40FLATLED is based on five [Module 2](https://github.com/FLMRobert/OpenLedModule/wiki/Modules---Module-2) circuit boards.
 
 ## Power Source
 
