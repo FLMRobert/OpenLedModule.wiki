@@ -24,5 +24,5 @@ You should stick to these recommendations in order to not destroy the LEDs.
 * 1 x Resistor 30 Ohm
 
 ## Module Applications
-* [40FLATLED (LED Panel)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-1MLED)
+* [40FLATLED (LED Panel)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-40FLATLED)
 * [1MLED (LED Light Strip)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-1MLED)
