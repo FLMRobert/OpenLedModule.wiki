@@ -15,11 +15,11 @@ Module 1 is designed to work with battery power (6 AA rechargeable batteries). Y
 Don't use less than three modules, otherwise you will destroy the LEDs. Don't use more than three modules, ortherwise your LEDs will remain dark. Use three of them. Really. It's true.
 
 ## LED
-* Osram Duris E5 GW JDSTS2.EM
+* [Osram Duris E5 GW JDSTS2.EM](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5)
 
 ## Parts
 * 4 x Osram Duris LED
 * 2 x Resistor 14 Ohm
 
 ## Module Applications
-* 25CMLED (LED Battery Torch Light)
+* [25CMLED (LED Battery Torch Light)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-25CMLED)
