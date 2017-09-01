@@ -1,6 +1,8 @@
 Welcome to the OpenLedModule wiki!
 
-OpenLedModule is an Open Hardware LED module Project.
+![Module 1 PCB](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/OpenLedModule01_Prototype02.jpg)
+
+OpenLedModule is an Open Hardware LED module project.
 The goal of the OpenLedModule project is to provide Open Hardware LED modules for everyone!
 
 The OpenLedModule documentation is still growing.
