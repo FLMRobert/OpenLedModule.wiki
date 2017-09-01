@@ -1,0 +1,24 @@
+# 25CMLED (LED Battery Torch Light) Overview
+
+The 25CMLED LED battery torch light was designed for LED workshops where you can learn how to solder LED modules in a reflow soldering oven.
+
+This 25CMLED torch light can be soldered and assembled by an average tinkerer in just three hours and without deeper soldering knowledge. 
+
+The 25CMLED torch light is not just useful for running LED workshops, but it is also as good demonstration object for the power of LEDs. The torch light emits a super bright light while being powered by batteries only.
+
+Finally, the special design of the torch light makes it also a flexible and useful companion for everyday use. You can use it for 
+
+* your next computer repair session under your desk
+* your next car repair session under your car
+* your next midnight hike in the wood
+* your next power outage 
+* ...
+
+## Module
+
+25CMLED is based on three Module 1 circuit boards.
+
+## Power Source
+
+Module 1 is designed to work with 6 AA rechargeable batteries.
+You need to chain Module 1 three times in order to get the correct electrical current per LED.
