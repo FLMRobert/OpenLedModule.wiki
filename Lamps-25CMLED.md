@@ -1,5 +1,10 @@
 # 25CMLED (LED Battery Torch Light) Overview
 
+![Lamp 25CMLED Original](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/25CMLED__small.jpg)
+![Lamp 25CMLED Prototype](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/25CMLEDModule1Prototype.JPG)   
+
+_Lamp 25CMLED: original lamp version and new prototype based on Module 1_ 
+
 The 25CMLED LED battery torch light was designed for LED workshops where you can learn how to solder LED modules in a reflow soldering oven.
 
 This 25CMLED torch light can be soldered and assembled by an average tinkerer in just three hours and without deeper soldering knowledge. 
