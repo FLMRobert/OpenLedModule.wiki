@@ -1,5 +1,9 @@
 # 1MLED (Standard Light Strip) Overview 
 
+![Lamp 1MLED](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp1MLED/Images/1MLED_old_small.jpg)
+
+_1MLED light strip_ 
+
 The 1MLED light strip was designed as replacement for three 60 W light bulbs. Because of the high efficiency of LEDs the light of the 40FLATLED lamp became even brighter as planned - it is almost as bright as two 60 W lamps.
 
 1MLED is a general purpose light strip and may be used in the kitchen or on other workplace where you need very bright light.
