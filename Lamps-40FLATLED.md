@@ -1,5 +1,9 @@
 # 40FLATLED (Standard Ceiling Light) Overview 
 
+![Lamp 40FLATLED](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/40FLATLEDPrototype_small.jpg)
+
+_40FLATLED LED panel_ 
+
 The 40FLATLED ceiling light was designed as replacement for a 60 W light bulb. Because of the high efficiency of LEDs the light of the 40FLATLED lamp became even brighter as planned - it is almost as bright as two 60 W lamps.
 
 40FLATLED is a general purpose ceiling light and may be used in the living room, bedroom, kitchen, corridor, ... wherever you want.
