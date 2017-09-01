@@ -1,6 +1,6 @@
 # 25CMLED (LED Battery Torch Light) Overview
 
-![Lamp 25CMLED Original](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/25CMLED__small.jpg)
+![Lamp 25CMLED](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/25CMLED__small.jpg)
 
 _25CMLED LED battery torch light_ 
 
