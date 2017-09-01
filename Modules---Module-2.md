@@ -1,5 +1,10 @@
 # Module 2 Overview
 
+![Module 2 Schematic](https://github.com/FLMRobert/OpenLedModule/blob/master/Module2/Images/OpenLedModule02_Schematic.png)
+![Module 2 PCB](https://github.com/FLMRobert/OpenLedModule/blob/master/Module2/Images/OpenLedModule02_Prototype01.JPG)
+![Module 2 Assembled](https://github.com/FLMRobert/OpenLedModule/blob/master/Module2/Images/OpenLedModule02_PrototypeBestueckt01.JPG )
+_Module 2: schematic, circuit board and assembled module_ 
+
 The idea for Module 2 was to use it for standard LED lamp projects. The module can be used for creating a LED lamp that replaces two 60 W light bulb (i.e. a "standard ceiling light") or to replace four 60 W light bulbs (i.e. the "standard living room ceiling light").
 
 Module 2 is designed to work with a constant current source of 350 mA or 700 mA.
