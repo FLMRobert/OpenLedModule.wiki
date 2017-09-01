@@ -17,12 +17,12 @@ Using a 700 mA current source corresponds ot the "four 60 W light bulbs" mode: W
 You should stick to these recommendations in order to not destroy the LEDs.
 
 ## LED
-* Osram Duris E5 GW JDSTS2.EM
+* [Osram Duris E5 GW JDSTS2.EM](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5)
 
 ## Parts
 * 8 x Osram Duris LED
 * 1 x Resistor 30 Ohm
 
 ## Module Applications
-* 40FLATLED ( LED Panel)
-* 1MLED (LED Light Strip)
+* [40FLATLED (LED Panel)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-1MLED)
+* [1MLED (LED Light Strip)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-1MLED)
