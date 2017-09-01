@@ -1,0 +1,22 @@
+# Module 2 Overview
+
+The idea for Module 2 was to use it for standard LED lamp projects. The module can be used for creating a LED lamp that replaces two 60 W light bulb (i.e. a "standard ceiling light") or to replace four 60 W light bulbs (i.e. the "standard living room ceiling light").
+
+Module 2 is designed to work with a constant current source of 350 mA or 700 mA.
+
+Using a 350 mA current source corresponds ot the "two 60 W light bulb" mode: With a 350 mA current source, you need to chain Module 2 five times in order to get the correct electrical current per LED.
+
+Using a 700 mA current source corresponds ot the "four 60 W light bulbs" mode: With a 700 mA current source, you need to chain Module 2 sevent times in order to get the correct electrical current per LED.
+
+You should stick to these recommendations in order to not destroy the LEDs.
+
+## LED
+* Osram Duris E5 GW JDSTS2.EM
+
+## Parts
+* 8 x Osram Duris LED
+* 1 x Resistor 30 Ohm
+
+## Module Applications
+* 40FLATLED ( LED Panel)
+* 1MLED (LED Light Strip)
