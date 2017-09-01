@@ -1,6 +1,6 @@
 Overview
-* [OpenLedModule Overview (EN)](https://github.com/FLMRobert/OpenLedModule/wiki/OpenLedModule-(EN)) 
-* [OpenLedModule Overview (GER)](https://github.com/FLMRobert/OpenLedModule/wiki/OpenLedModule-(GER))
+* [OpenLedModule (EN)](https://github.com/FLMRobert/OpenLedModule/wiki/OpenLedModule-(EN)) 
+* [OpenLedModule (GER)](https://github.com/FLMRobert/OpenLedModule/wiki/OpenLedModule-(GER))
 
 Lamps
 * [25CMLED (LED Battery Torch Light)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-25CMLED)
