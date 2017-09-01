@@ -22,3 +22,5 @@ The 1MLED light strip can be soldered and assembled by an average tinkerer in a 
 
 1MLED is powered by a Constant Current Source with a 
 current of 700 mA.
+
+[Data Sheet 1MLED](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Lamps-1MLED)
