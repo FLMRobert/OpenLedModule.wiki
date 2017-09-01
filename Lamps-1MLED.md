@@ -16,7 +16,7 @@ The 1MLED light strip can be soldered and assembled by an average tinkerer in a 
 
 ## Module
 
-1MLED is based on seven Module 2 circuit boards.
+1MLED is based on seven [Module 2](https://github.com/FLMRobert/OpenLedModule/wiki/Modules---Module-2) circuit boards.
 
 ## Power Source
 
