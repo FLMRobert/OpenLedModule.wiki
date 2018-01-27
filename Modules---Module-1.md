@@ -17,9 +17,13 @@ Don't use less than three modules, otherwise you will destroy the LEDs. Don't us
 ## LED
 * [Osram Duris E5 GW JDSTS2.EM](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5)
 
-## Parts
-* 4 x Osram Duris LED
-* 2 x Resistor 14 Ohm
+## Bill of Material
+
+Count | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
+--- | --- | --- | --- | --- | --- | --- | --- | ---
+4 | ![Module 1 Schematic](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/OpenLedModule01_Schematic.png) | SMD LED | GW JDSTS2.EM | D1 - D4 | Osram DURIS E5, 4000K | led1.de | 0,53 € | 2,12 €
+2 | ![Module 1 Schematic](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/OpenLedModule01_Schematic.png) | SMD Resistor | RC3216F150CS | R1, R2 | e.g. Samsung, 1206, 15 Ohm, 0,25 W | conrad.de | 0,02 € | 0,04 €
+2 | ![Module 1 Schematic](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/OpenLedModule01_Schematic.png) | Pin Header | PSS 254/2W | CONN1, CONN2 | Pin Header, 2 Pin, 90 degree | reichelt.de | 0,02 € | 0,04 €
 
 ## Module Applications
 * [25CMLED (LED Battery Torch Light)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-25CMLED)
