@@ -6,6 +6,16 @@
 ## Power Source
 * Battery Pack (6 rechargeable AA batteries)
 
+## Electric Characteristics
+* Voltage: 7,2 V (voltage of six AA rechargeable batteries)
+* Current: per parallel LED 100 - 120 mA
+* Power: ~3,5 W
+
+## Light Characteristics
+* Luminouse Flux per LED: 51 lm (@ 2,95 V / 100 mA)
+* Luminous Flux per Module: 204 lm (4 LEDs)
+* Total Luminous Flux: 612 lm (3 x Module 1)
+
 ## Bill of Material
 
 ### LED Modules and Connectors
@@ -25,12 +35,3 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 
 ... more parts to come - this lamp is still under development.
 
-## Electric Characteristics
-* Voltage: 7,2 V (voltage of six AA rechargeable batteries)
-* Current: per parallel LED 100 - 120 mA
-* Power: ~3,5 W
-
-## Light Characteristics
-* Luminouse Flux per LED: 51 lm (@ 2,95 V / 100 mA)
-* Luminous Flux per Module: 204 lm (4 LEDs)
-* Total Luminous Flux: 612 lm (3 x Module 1)
