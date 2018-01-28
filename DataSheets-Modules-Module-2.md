@@ -27,10 +27,6 @@
 * Luminous Flux per Module: 408 lm (8 LEDs)
 * Luminous Flux per LED: 51 lm (@ 2,95 V / 100 mA)
 
-## Module Applications
-* 40FLATLED ( LED Panel)
-* 1MLED (LED Light Strip)
-
 ## Bill of Material
 Quantity | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
 --- | --- | --- | --- | --- | --- | --- | --- | ---
