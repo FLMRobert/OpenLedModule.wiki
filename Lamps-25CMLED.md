@@ -14,7 +14,7 @@ Finally, the special design of the torch light makes it also a flexible and usef
 
 * your next computer repair session under your desk
 * your next car repair session under your car
-* your next midnight hike in the wood
+* your next midnight hike in the forest
 * your next power outage 
 * ...
 
