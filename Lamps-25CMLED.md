@@ -32,4 +32,6 @@ _New 25CMLED prototype based on Module 1_
 Module 1 is designed to work with 6 AA rechargeable batteries.
 You need to chain Module 1 three times in order to get the correct electrical current per LED.  
 
+## Data Sheet 
+
 [25CMLED Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Lamps-25CMLED)
