@@ -19,3 +19,5 @@ Don't use less than three modules, otherwise you will destroy the LEDs. Don't us
 
 ## Module Applications
 * [25CMLED (LED Battery Torch Light)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-25CMLED)
+
+[Module 1 Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Modules-Module-1)
