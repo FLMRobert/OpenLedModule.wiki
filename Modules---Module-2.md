@@ -22,3 +22,6 @@ You should stick to these recommendations in order to not destroy the LEDs.
 ## Module Applications
 * [40FLATLED (LED Panel)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-40FLATLED)
 * [1MLED (LED Light Strip)](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-1MLED)
+
+## Data Sheet
+[Module 2 Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Modules-Module-2)
