@@ -23,7 +23,7 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 25 cm | ![Module 1](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/AluminiumProfile_icon.png) | Aluminium Profile | E1U 40x40x16x2 | PROFILE | Aluminium Profile | [alu-spezi.de](http://alu-spezi.de/epages/39916185-3f40-410c-8304-8e98310e5b8d.sf/de_DE/?ObjectPath=/Shops/39916185-3f40-410c-8304-8e98310e5b8d/Products/%22E1U%2040x40x16x2%22) | 2,35 € | 9,40 € (1m)
 
-... more to come
+... more parts to come - this lamp is still under development.
 
 ## Electric Characteristics
 * Voltage: 7,2 V (voltage of six AA rechargeable batteries)
