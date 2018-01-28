@@ -6,6 +6,16 @@
 ## Power Source
 * Meanwell Constant Current Source, 350 mA
 
+## Electric Characteristics
+* Voltage: 22,8 V (voltage of eight serial LEDs)
+* Current: per parallel LED 70 mA
+* Power: ~8 W
+
+## Light Characteristics
+* Total Luminous Flux: 1360 lm (5 x Module 2)
+* Luminous Flux per Module: 272 lm (8 LEDs)
+* Luminous Flux per LED: 34 lm (@ 2,85 V / 70 mA)
+
 ## Bill of Material
 
 ### LED Modules and Connectors
@@ -25,12 +35,4 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 
 ... more parts to come - this lamp is still under development.
 
-## Electric Characteristics
-* Voltage: 22,8 V (voltage of eight serial LEDs)
-* Current: per parallel LED 70 mA
-* Power: ~8 W
 
-## Light Characteristics
-* Total Luminous Flux: 1360 lm (5 x Module 2)
-* Luminous Flux per Module: 272 lm (8 LEDs)
-* Luminous Flux per LED: 34 lm (@ 2,85 V / 70 mA)
