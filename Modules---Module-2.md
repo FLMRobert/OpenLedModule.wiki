@@ -20,7 +20,7 @@ You should stick to these recommendations in order to not destroy the LEDs.
 * [Osram Duris E5 GW JDSTS2.EM](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5)
 
 ## Bill of Material
-Count | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
+Quantity | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 8 | ![SMD LED](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/SMDLED_icon.png) | SMD LED | GW JDSTS2.EM | D1 - D4 | Osram DURIS E5, 4000K | [led1.de](https://www.led1.de/shop/osram-duris-e5-led-neutralweiss-4000k-gw-jdsts2em-hrht-xx55-1.html) | 0,53 € | 4,24 €
 1 | ![SMD Resistor](https://github.com/FLMRobert/OpenLedModule/blob/master/Module2/Images/SMDResistor30_icon.png) | SMD Resistor | RC3216F300CS | R1 | e.g. Samsung, 1206, 30 Ohm, 0,25 W | [conrad.de](https://www.conrad.de/de/dickschicht-widerstand-30-smd-1206-025-w-1-100-ppm-samsung-electro-mechanics-rc3216f30r0cs-rc3216f300cs-1-st-435545.html) | 0,02 € | 0,02 €
