@@ -19,7 +19,7 @@ Don't use less than three modules, otherwise you will destroy the LEDs. Don't us
 
 ## Bill of Material
 
-Count | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
+Quantity | Image | Name | Manufacturer ID | PCB ID | Description | Supplier | Cost | Total Cost
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 4 | ![SMD LED](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/SMDLED_icon.png) | SMD LED | GW JDSTS2.EM | D1 - D4 | Osram DURIS E5, 4000K | [led1.de](https://www.led1.de/shop/osram-duris-e5-led-neutralweiss-4000k-gw-jdsts2em-hrht-xx55-1.html) | 0,53 € | 2,12 €
 2 | ![SMD Resistor](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/SMDResistor15_icon.png) | SMD Resistor | RC3216F150CS | R1, R2 | e.g. Samsung, 1206, 15 Ohm, 0,25 W | [conrad.de](https://www.conrad.de/de/dickschicht-widerstand-15-smd-1206-025-w-1-100-ppm-samsung-electro-mechanics-rc3216f15r0cs-rc3216f150cs-1-st-433955.html) | 0,02 € | 0,04 €
