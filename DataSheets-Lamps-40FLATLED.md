@@ -23,6 +23,8 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 1 | ![Frame](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/PictureFrame_icon.png) | Frame | RIBBA 003.784.03 | FRAME | IKEA Ribba Picture Frame | [ikea.com](http://www.ikea.com/de/de/catalog/products/00378403/) | 4,99 € | 4,99 €
 
+... more parts to come - this lamp is still under development.
+
 ## Electric Characteristics
 * Voltage: 22,8 V (voltage of eight serial LEDs)
 * Current: per parallel LED 70 mA
