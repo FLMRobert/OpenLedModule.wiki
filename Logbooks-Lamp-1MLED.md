@@ -24,4 +24,14 @@ aluminium profile is optimal with respect to thermal resistance.
 
 # Logbook
 
-... more details to come ...
+## Temperature Tests
+
+The first temperature tests to be carried out are a comparison of special thermal conductive adhesive tape (which is expensive) versus "normal" double sided adhesive tape.
+
+![1MLED Thermal Tape](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp1MLED/Images/Logbook/1MLEDThermalTape.png)
+
+_Module 2 attached with thermal conductive adhesive tape_ 
+
+![1MLED Normal Tape](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp1MLED/Images/Logbook/1MLEDNormalTape.png)
+
+_Module 2 attached with normal adhesive tape_ 
