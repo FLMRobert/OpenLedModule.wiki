@@ -29,8 +29,7 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 5 | ![Female Connector](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/Connector_icon.png) | Female Connector | PSK 254/2W | FEMCONN1 - FEMCONN5 | Female PSK Connector, 2 Pin | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-254-2W/3/index.html?ACTION=3&LA=517&ARTICLE=14857&GROUPID=7525&trstct=lsbght_sldr::6844) | 0,01 € | 0,05 €
 10 | ![PSK Contact](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/Contact_icon.png) | PSK Contact | PSK-KONTAKTE | CONTACT1 - CONTACT10 | PSK Contact | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-KONTAKTE/3/index.html?ACTION=3&LA=517&ARTICLE=14861&GROUPID=7525&trstct=lsbght_sldr::14857) | 0,0145 € | 0,29 € (20)
 1 | ![Battery Clip](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/BatteryClip_icon.png) | Battery Clip | 650514 | CLIP | Battery Clip | [conrad.de](https://www.conrad.de/de/batterieclip-1x-9-v-block-druckknopfanschluss-l-x-b-x-h-26-x-13-x-8-mm-beltrona-9v-i-clip-s-650514.html) | 0,59 € | 0,59 €
-1 | ![Battery Holder](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/BatteryHolder_icon.png) | Battery Holder | 615587 | BATTERIES | Battery Holder | [conrad.de](https://www.conrad.de/de/batteriehalter-6x-mignon-aa-druckknopfanschluss-l-x-b-x-h-58-x-28-x-47-mm-goobay-12469-615587.html
-) | 1,89 € | 1,89 €
+1 | ![Battery Holder](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/BatteryHolder_icon.png) | Battery Holder | 615587 | BATTERIES | Battery Holder | [conrad.de](https://www.conrad.de/de/batteriehalter-6x-mignon-aa-druckknopfanschluss-l-x-b-x-h-58-x-28-x-47-mm-goobay-12469-615587.html) | 1,89 € | 1,89 €
 
 
 ### Grip Parts
