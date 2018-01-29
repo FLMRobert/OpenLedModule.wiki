@@ -23,3 +23,4 @@ Data Sheets Modules
 Logbooks
 * [Logbooks Overview](https://github.com/FLMRobert/OpenLedModule/wiki/Lookbooks-Overview)
 * [Logbook Lamp 25CMLED](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-25CMLED)
+* [Logbook Lamp 40FLATLED](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-40FLATLED)
