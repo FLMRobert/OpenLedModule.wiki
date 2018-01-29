@@ -36,7 +36,7 @@ You need to chain Module 1 three times in order to get the correct electrical cu
 
 **The 25CMLED lamp is currently being reworked.**
 
-Background info: the former version of this lamp consisted of individual SMD LEDs a 3D printed grip.
+Background info: the former version of this lamp consisted of individual SMD LEDs and a 3D printed grip.
 The new version of 25CMLED will consist of three Modules 1 and a lasercut grip.
 
 Please consult the [25CMLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-25CMLED) to check out the current status of the lamp.
