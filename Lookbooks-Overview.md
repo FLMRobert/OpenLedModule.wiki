@@ -19,4 +19,4 @@ and information about reasons for choosing a specific design.
 * Module 2 Logbook
 * [Lamp 25CMLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-25CMLED)
 * [Lamp 40FLATELED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-40FLATLED)
-* Lamp 1MLED Logbook
+* [Lamp 1MLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-1MLED)
