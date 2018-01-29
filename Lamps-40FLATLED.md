@@ -22,6 +22,12 @@ This 40FLATLED ceiling light can be soldered and assembled by an average tinkere
 40FLATLED is powered by a Constant Current Source with a 
 current of 350 mA.
 
+## Lamp Design Status
+
+**The 40FLATLED lamp is currently being designed.**
+
+Please consult the [40FLATLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-40FLATLED) to check out the current status of the lamp.
+
 ## Data Sheet 
 
 [Data Sheet 40FLATLED](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Lamps-40FLATLED)
