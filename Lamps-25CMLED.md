@@ -20,7 +20,7 @@ Finally, the special design of the torch light makes it also a flexible and usef
 
 ## Module
 
-25CMLED is based on three Module 1 circuit boards.
+25CMLED is based on three [Module 1](https://github.com/FLMRobert/OpenLedModule/wiki/Modules---Module-1) circuit boards.
 
 ![Lamp 25CMLED Prototype](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/25CMLEDModule1Prototype.JPG)   
 
