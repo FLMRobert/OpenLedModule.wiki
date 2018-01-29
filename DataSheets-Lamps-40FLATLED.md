@@ -18,7 +18,7 @@
 
 ## Bill of Material
 
-### LED Modules and Connectors
+### LED Modules, Connectors and Power Source
 
 Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplier | Cost | Total Cost
 --- | --- | --- | --- | --- | --- | --- | --- | ---
@@ -26,6 +26,9 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 40 | ![SMD LED](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/SMDLED_icon.png) | SMD LED | GW JDSTS2.EM | D1 - D12 | Osram DURIS E5, 4000K | [led1.de](https://www.led1.de/shop/osram-duris-e5-led-neutralweiss-4000k-gw-jdsts2em-hrht-xx55-1.html) | 0,53 € | 21,20 €
 5 | ![SMD Resistor](https://github.com/FLMRobert/OpenLedModule/blob/master/Module2/Images/SMDResistor30_icon.png) | SMD Resistor | RC3216F300CS | R1 - R5 | e.g. Samsung, 1206, 30 Ohm, 0,25 W | [conrad.de](https://www.conrad.de/de/dickschicht-widerstand-30-smd-1206-025-w-1-100-ppm-samsung-electro-mechanics-rc3216f30r0cs-rc3216f300cs-1-st-435545.html) | 0,02 € | 0,10 €
 9 | ![Pin Header](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/PinHeader_icon.png) | Pin Header | PSS 254/2W | CONN1 - CONN5 | Pin Header, 2 Pin, 90 degree | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSS-254-2W/3/index.html?ACTION=3&LA=446&ARTICLE=14908&GROUPID=7525&artnr=PSS+254%2F2W&SEARCH=PSS%2B254%252F2W&trstct=pos_0) | 0,02 € | 0,18 €
+9 | ![Female Connector](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/Connector_icon.png) | Female Connector | PSK 254/2W | FEMCONN1 - FEMCONN9 | Female PSK Connector, 2 Pin | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-254-2W/3/index.html?ACTION=3&LA=517&ARTICLE=14857&GROUPID=7525&trstct=lsbght_sldr::6844) | 0,01 € | 0,09 €
+18 | ![PSK Contact](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/Contact_icon.png) | PSK Contact | PSK-KONTAKTE | CONTACT1 - CONTACT18 | PSK Contact | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-KONTAKTE/3/index.html?ACTION=3&LA=517&ARTICLE=14861&GROUPID=7525&trstct=lsbght_sldr::14857) | 0,0145 € | 0,29 € (20)
+1 | ![Power Supply](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/PowerSupply_icon.png) | Power Supply | MW LPC-20-350 | POWERSUPPLY | Power Supply, 350 mA | [reichelt.de](https://www.reichelt.de/Treiber-mit-festen-Anschlussleitungen/MW-LPC-20-350/3/index.html?ACTION=3&LA=446&ARTICLE=100618&GROUPID=7259&artnr=MW+LPC-20-350&SEARCH=LPC-20-350) | 9,99 € | 9,99 €
 
 ### Housing Parts
 
