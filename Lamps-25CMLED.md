@@ -32,6 +32,16 @@ _New 25CMLED prototype based on Module 1_
 Module 1 is designed to work with 6 AA rechargeable batteries.
 You need to chain Module 1 three times in order to get the correct electrical current per LED.  
 
+## Lamp Design Status
+
+**The 25CMLED lamp is currently being reworked.**
+
+Background info: the former version of this lamp consisted of individual SMD LEDs a 3D printed grip.
+The new version of 25CMLED will consist of three Modules 1 and a lasercut grip.
+
+Please consult the [25CMLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-25CMLED) to check out the current status of the lamp.
+
+
 ## Data Sheet 
 
 [25CMLED Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Lamps-25CMLED)
