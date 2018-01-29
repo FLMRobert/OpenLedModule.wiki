@@ -19,10 +19,22 @@ aluminium profile is optimal with respect to thermal resistance.
 
 # Status
 
+- Seven modules Module 2 were soldered
 - First tests with LED Module 2 done
 - First temperature tests in progress
 
 # Logbook
+
+## Lamp Construction
+
+For lamp 1MLED seven Module 2 modules had to be soldered.
+For me it was the first time I soldered so many modules in one go. 
+The experience was that it is really no big deal: applying the soldering paste and pick and place 
+of the LEDs and the resistor takes just 2 - 3 minutes per module.
+Then you can solder all modules in one go in 10 minutes (using a semi-professional soldering oven).
+ 
+![Modules for 1MLED lamp](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp1MLED/Images/Logbook/1MLEDModules.png)
+
 
 ## Temperature Tests
 
