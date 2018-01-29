@@ -28,13 +28,13 @@ Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplie
 9 | ![Pin Header](https://github.com/FLMRobert/OpenLedModule/blob/master/Module1/Images/PinHeader_icon.png) | Pin Header | PSS 254/2W | CONN1 - CONN5 | Pin Header, 2 Pin, 90 degree | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSS-254-2W/3/index.html?ACTION=3&LA=446&ARTICLE=14908&GROUPID=7525&artnr=PSS+254%2F2W&SEARCH=PSS%2B254%252F2W&trstct=pos_0) | 0,02 € | 0,18 €
 9 | ![Female Connector](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Connector_icon.png) | Female Connector | PSK 254/2W | FEMCONN1 - FEMCONN9 | Female PSK Connector, 2 Pin | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-254-2W/3/index.html?ACTION=3&LA=517&ARTICLE=14857&GROUPID=7525&trstct=lsbght_sldr::6844) | 0,01 € | 0,09 €
 18 | ![PSK Contact](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Contact_icon.png) | PSK Contact | PSK-KONTAKTE | CONTACT1 - CONTACT18 | PSK Contact | [reichelt.de](https://www.reichelt.de/Platinen-Steckverbinder/PSK-KONTAKTE/3/index.html?ACTION=3&LA=517&ARTICLE=14861&GROUPID=7525&trstct=lsbght_sldr::14857) | 0,0145 € | 0,29 € (20)
-1 | ![Power Supply](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/PowerSupply_icon.png) | Power Supply | MW LPC-20-350 | POWERSUPPLY | Power Supply, 350 mA | [reichelt.de](https://www.reichelt.de/Treiber-mit-festen-Anschlussleitungen/MW-LPC-20-350/3/index.html?ACTION=3&LA=446&ARTICLE=100618&GROUPID=7259&artnr=MW+LPC-20-350&SEARCH=LPC-20-350) | 9,99 € | 9,99 €
+1 | ![Power Supply](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/PowerSource350_icon.png) | Power Supply | MW LPC-20-350 | POWERSUPPLY | Power Supply, 350 mA | [reichelt.de](https://www.reichelt.de/Treiber-mit-festen-Anschlussleitungen/MW-LPC-20-350/3/index.html?ACTION=3&LA=446&ARTICLE=100618&GROUPID=7259&artnr=MW+LPC-20-350&SEARCH=LPC-20-350) | 9,99 € | 9,99 €
 
 ### Housing Parts
 
 Quantity | Image | Name | Manufacturer ID | Lamp Part ID | Description | Supplier | Cost | Total Cost
 --- | --- | --- | --- | --- | --- | --- | --- | ---
-1 | ![Frame](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/PictureFrame_icon.png) | Frame | RIBBA 003.784.03 | FRAME | IKEA Ribba Picture Frame | [ikea.com](http://www.ikea.com/de/de/catalog/products/00378403/) | 4,99 € | 4,99 €
+1 | ![Frame](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/Ribba_icon.png) | Frame | RIBBA 003.784.03 | FRAME | IKEA Ribba Picture Frame | [ikea.com](http://www.ikea.com/de/de/catalog/products/00378403/) | 4,99 € | 4,99 €
 
 ... more parts to come - this lamp is still under development.
 
