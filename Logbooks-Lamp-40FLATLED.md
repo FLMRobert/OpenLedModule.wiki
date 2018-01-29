@@ -24,12 +24,16 @@ the LED temperature in a reasonable range.
 The main challenge of lamp 40FLATLED is to find a temperature management strategy.
 Therefore my first step was to run some temperature tests under different conditions. 
 
-![40FLATLED Temperature Test](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/Logbook/40FLATLEDTemperature.png)
+![40FLATLED Temperature Test](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/Logbook/40FLATLEDTemperatureExperiment.png)
 
-_40FLATLED temparature test (an Arduino was used for measuring the temperature)_ 
+_40FLATLED temperature test (an Arduino was used for measuring the temperature)_ 
 
 The results of the measurements are given below.
 The uppermost curve shows the rising heat without any cooling. The peak temperature was 51 degrees celsius.
 The lower curves illustrate the influence of different cooling measures (adding holes to the back plane, attaching metal pads to the modules).
 The most successful method was adding metal pads and connecting them with aluminium profiles as depicted in the image above. When doing that, the temperature dropped to 47 degrees celsius.
+
+![40FLATLED Temperature Curves](https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp40FLATLED/Images/Logbook/40FLATLEDTemperatureCurves.png)
+
+_40FLATLED temparature curves_ 
 
