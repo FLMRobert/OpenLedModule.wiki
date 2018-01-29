@@ -23,6 +23,12 @@ The 1MLED light strip can be soldered and assembled by an average tinkerer in a 
 1MLED is powered by a Constant Current Source with a 
 current of 700 mA.
 
+## Lamp Design Status
+
+**The 1MLED lamp is currently being designed.**
+
+Please consult the [1MLED Logbook](https://github.com/FLMRobert/OpenLedModule/wiki/Logbooks-Lamp-1MLED) to check out the current status of the lamp.
+
 ## Data Sheet 
 
 [Data Sheet 1MLED](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Lamps-1MLED)
