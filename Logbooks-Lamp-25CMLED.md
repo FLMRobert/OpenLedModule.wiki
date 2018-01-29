@@ -27,6 +27,6 @@ Therefore the current 25CMLED design project has two main goals:
 - First lasercut MDF prototype done
 - Improved MDF prototype in progress
 
-Lobook
+# Lobook
 
 ... more details to come ...
