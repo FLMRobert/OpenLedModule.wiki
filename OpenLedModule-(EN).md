@@ -1,14 +1,17 @@
 # OpenLedModule Overview
 
 The OpenLedModule project provides Open Hardware LED modules for everyone!
+With OpenLedModule, you can easily build your own lighting fixture - just follow these steps:
 
-With OpenLedModule, you can easily build your own lighting fixture:
+***
 
 **Step 1**: Choose a basic LED lamp model that fits your needs
 
 _Example_: choose [40FLATLED](https://github.com/FLMRobert/OpenLedModule/wiki/Lamps-40FLATLED) - a ceiling lamp that is as bright as two 60W light bulbs.
 
 ![Choose Lamp Model](https://github.com/FLMRobert/OpenLedModule/blob/master/Wiki/Images/LampChoice.png)
+
+***
 
 **Step 2**: Check which LED Module is required to build the lamp model
 
