@@ -1,7 +1,5 @@
 # OpenLedModule Overview
 
-OpenLedModule - an Open Hardware LED module project
-
 The OpenLedModule project provides Open Hardware LED modules for everyone!
 
 With OpenLedModule, you can easily build your own lighting fixture:
