@@ -22,6 +22,7 @@ Data Sheets Modules
 
 Assembly Instructions
 * [Assembly Overview](https://github.com/FLMRobert/OpenLedModule/wiki/Assembly-Instructions-Overview)
+* [Assembly Module 1](https://github.com/FLMRobert/OpenLedModule/wiki/Assembly-Module-1)
 * [Assembly 25CMLED](https://github.com/FLMRobert/OpenLedModule/wiki/Assembly-Lamp-25CMLED)
 
 Logbooks
