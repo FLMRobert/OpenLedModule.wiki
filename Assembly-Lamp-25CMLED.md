@@ -90,8 +90,7 @@ Step | Illustration | Instructions
 
 Step | Illustration | Instructions 
 --- |--- | --- 
-29 | <a href="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/29.jpg"><img src="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/29.jpg" width=600\></a> | Prepare battery clip and battery pack. Plug the battery clip to the battery pack and push the cables through the
-holes so that they stick out at the other side of the battery pack.
+29 | <a href="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/29.jpg"><img src="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/29.jpg" width=600\></a> | Prepare battery clip and battery pack. Plug the battery clip to the battery pack and push the cables through the holes so that they stick out at the other side of the battery pack.
 30 | <a href="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/30.jpg"><img src="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/30.jpg" width=600\></a> | Cables rerouted to other side of the battery pack.
 31 | <a href="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/31.jpg"><img src="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/31.jpg" width=600\></a> | Prepare soldering iron, solder, heat shrinking tubes, lighter and third hand.
 32 | <a href="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/32.jpg"><img src="https://github.com/FLMRobert/OpenLedModule/blob/master/Lamp25CMLED/Images/Assembly/32.jpg" width=600\></a> | Solder the cables (1) battery cable red to switch cable red, (2) battery cable black to LED cable black and (3)
