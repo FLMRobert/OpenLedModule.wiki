@@ -20,6 +20,9 @@ Data Sheets Modules
 * [Module 1 Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Modules-Module-1)
 * [Module 2 Data Sheet](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Modules-Module-2)
 
+Ordering
+* [Ordering Overview](https://github.com/FLMRobert/OpenLedModule/wiki/Ordering-Overview)
+
 Assembly Instructions
 * [Assembly Overview](https://github.com/FLMRobert/OpenLedModule/wiki/Assembly-Instructions-Overview)
 * [Assembly Module 1](https://github.com/FLMRobert/OpenLedModule/wiki/Assembly-Module-1)
