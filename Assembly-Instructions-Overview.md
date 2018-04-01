@@ -1,6 +1,6 @@
 # Overview
 
-This pages gives an overview over all availble module and lamp assembly instructions.
+This pages gives an overview over all available module and lamp assembly instructions.
 Please note that not all instructions are available yet, since some of the
 lamp models are still under construction.
 
