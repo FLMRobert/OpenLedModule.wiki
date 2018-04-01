@@ -12,5 +12,5 @@ number of modules.
 
 # Order at AISLER
 
-* [Order Module 1 V3](https://aisler.net/p/RAMKISIE)
-* [Order Module 2 V3](https://aisler.net/p/HRMWGJVL)
+* [Order Module 1 V3](https://aisler.net/p/ZRPKQATD)
+* [Order Module 2 V3](https://aisler.net/p/GOUOQREA)
