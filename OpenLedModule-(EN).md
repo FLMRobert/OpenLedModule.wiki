@@ -21,7 +21,7 @@ _Example_: for lamp 40FLATLED, [Module 2](https://github.com/FLMRobert/OpenLedMo
 
 **Step 3**: Order the required number of LED Modules from a PCB (circuit board) manufacturer of your choice
 
-_Example_: order five Module 2 PCBs to build lamp 40FLATLED e.g. order them [here from Aisler](https://aisler.net/FLMRobert/openledmodule2/openledmodule2).
+_Example_: [order](https://github.com/FLMRobert/OpenLedModule/wiki/Ordering-Overview) five Module 2 PCBs to build lamp 40FLATLED.
 
 ![Check Lamp Module](https://github.com/FLMRobert/OpenLedModule/blob/master/Wiki/Images/40FLATLEDOpen.png)
 
@@ -29,9 +29,7 @@ _Example_: order five Module 2 PCBs to build lamp 40FLATLED e.g. order them [her
 
 **Step 4**: Order the parts (LEDs, resistors and pin headers) that are required for assembling the LED module
 
-_Example_: for each Module 2, you need to order eight [OSRAM Duris E5](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5) LEDs and one 30 Ohm resistor. This totals to 40 LEDs and five resistors for the five 
-modules of lamp 40FLATLED. In addition to that you need nine pin headers that are required for connecting
-the module connector cables. 
+_Example_: the [Data Sheet of Module 2](https://github.com/FLMRobert/OpenLedModule/wiki/DataSheets-Modules-Module-2) lists all parts that are required for module assembly. For Module 2 you need to order eight [OSRAM Duris E5](https://github.com/FLMRobert/OpenLedModule/wiki/LEDs-OSRAM-Duris-E5) LEDs and one 30 Ohm resistor. This totals to 40 LEDs and five resistors for the five modules of lamp 40FLATLED. In addition to that you need nine pin headers that are required for connecting the module connector cables. 
 
 ***
 
